@@ -1,6 +1,6 @@
 services:
   cockroach:
-    image: ${COCKROACHDB_IMAGE:-cockroachdb/cockroach:v26.3.3@sha256:c26ade775c65d4f4493f994155bb8bd347e9f189e1b699ec8dd6afd000f43aeb}
+    image: ${COCKROACHDB_IMAGE:-cockroachdb/cockroach:v26.4.3@sha256:e65ed42aecf4ff3090301a06c3bfcc1e7a079bc97878cefb844b7b811f40c764}
     container_name: cockroach
     ports:
       - "26257:26257"
